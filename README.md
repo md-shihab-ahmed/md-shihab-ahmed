@@ -89,7 +89,7 @@ A native systems-programming security utility written in C to detect real-time f
 
 An open, high-concurrency international microtask marketplace engineered with defense-in-depth principles:
 * **Multi-Role Privilege Separation:** Isolated authenticated workflows for Workers (deliverable evidence lockers, milestone trackers) and Buyers (campaign creation wizard, review queues, deposit management).
-* **Hardened Security Architecture:** Password security utilizing memory-hard `Argon2id` hashing, rate-limiting brute-force lockouts, and a completely cloaked administrative surface (`/admin` returns a genuine `404 Not Found`; private Founder console isolated at `/shihab-vault-7860`).
+* **Hardened Security Architecture:** Password security utilizing memory-hard `Argon2id` hashing, rate-limiting brute-force lockouts, and a completely cloaked administrative surface (`/admin` returns a genuine `404 Not Found`; private admin console).
 * **Double-Entry Simulated Escrow:** Built with integer USD cent accounting (`BigInt`) to prevent rounding vulnerabilities, backed by automated 72-hour review SLAs.
 * **Progressive Web App (PWA):** Fully responsive mobile-first architecture tested across 28 production endpoints with zero console errors.
 
