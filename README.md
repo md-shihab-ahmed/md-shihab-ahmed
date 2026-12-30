@@ -5,7 +5,7 @@
 **[University of Frontier Technology, Bangladesh (UFTB)](https://uftb.ac.bd/)**
 
 [![GitHub Profile Views](https://komarev.com/ghpvc/?username=md-shihab-ahmed&color=00d2ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/md-shihab-ahmed)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md._Shihab_Ahmed-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-shihab-ahmed-32b703438/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md._Shihab_Ahmed-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-shihab-ahmed-cyse/)
 [![Fiverr](https://img.shields.io/badge/Fiverr-shihab__55-10B981?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/shihab_55)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdshihabahmed14796178@gmail.com)
 
@@ -48,8 +48,8 @@ I balance academic theory with concrete, verifiable engineering deliverables.
       • <b>Threat Analysis</b> (Nmap, Wireshark)
     </td>
     <td valign="top">
-      • <b>Next.js 15</b> (App Router, Server Actions)<br/>
-      • <b>React 19</b> & <b>TypeScript</b><br/>
+      • <b>Next.js 14</b> (App Router, Server Actions)<br/>
+      • <b>React 18</b> & <b>TypeScript</b><br/>
       • <b>Tailwind CSS</b> (Mobile-First UI/UX)<br/>
       • <b>NestJS</b> (Modular Monolith, REST APIs)<br/>
       • <b>PostgreSQL 16+</b> & <b>Prisma ORM</b><br/>
@@ -82,7 +82,7 @@ A native systems-programming security utility written in C to detect real-time f
 ---
 
 ### 2. 🌐 [EarnXpress — Full-Stack Crowdsourcing Task Marketplace](https://github.com/md-shihab-ahmed/earnxpress)
-> **Technologies:** Next.js 15, React 19, TypeScript, Tailwind CSS, NestJS 10, PostgreSQL 16, Prisma ORM, Argon2id  
+> **Technologies:** Next.js 14, React 18, TypeScript, Tailwind CSS, NestJS 10, PostgreSQL 16, Prisma ORM, Argon2id  
 > **Status:** Production Deployed • Verified 28/28 Routes Passed (100% Audit)  
 > 🔗 **Live Platform:** [https://earnxpress-marketplace.vercel.app](https://earnxpress-marketplace.vercel.app)  
 > 🎬 **System Documentary:** [https://earnxpress-marketplace.vercel.app/documentary](https://earnxpress-marketplace.vercel.app/documentary)
@@ -118,7 +118,7 @@ A structured collection of 90+ algorithmic implementations documenting continuou
 
 - [x] Systems Programming Foundations in C (Memory, File I/O, Win32 API)
 - [x] File Integrity & Cryptographic Hashing Engine (`SentinelC`)
-- [x] Full-Stack Secure Marketplace Architecture (`EarnXpress` Next.js 15 + NestJS)
+- [x] Full-Stack Secure Marketplace Architecture (`EarnXpress` Next.js 14 + NestJS)
 - [ ] Computer Networking Deep Dive (Packet analysis, VLANs, Routing in Cisco Packet Tracer)
 - [ ] Advanced Linux System Administration & Kernel Security Concepts
 - [ ] Socket Programming in C (Custom multi-threaded TCP/IP server)
@@ -130,7 +130,7 @@ A structured collection of 90+ algorithmic implementations documenting continuou
 
 I am actively open to **Cybersecurity Internships (AppSec, SOC, Penetration Testing)**, research collaborations, and open-source contributions:
 
-* 🌐 **LinkedIn:** [linkedin.com/in/md-shihab-ahmed-32b703438](https://www.linkedin.com/in/md-shihab-ahmed-32b703438/)
+* 🌐 **LinkedIn:** [linkedin.com/in/md-shihab-ahmed-cyse](https://www.linkedin.com/in/md-shihab-ahmed-cyse/)
 * 💼 **Fiverr Profile:** [fiverr.com/shihab_55](https://www.fiverr.com/shihab_55)
 * 📧 **Primary Email:** [mdshihabahmed14796178@gmail.com](mailto:mdshihabahmed14796178@gmail.com)
 * 📍 **Location:** Bangladesh
